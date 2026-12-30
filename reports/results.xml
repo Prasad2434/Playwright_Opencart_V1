@@ -1,0 +1,39 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="1" time="27.769548000000004">
+<testsuite name="web\end-to-end-shopping-flow.spec.ts" timestamp="2026-12-29T10:58:07.903Z" hostname="chromium" tests="1" failures="0" skipped="0" time="17.475" errors="1">
+<testcase name="End-to-end customer shopping flow @master @sanity @regression @web @end-to-end" classname="web\end-to-end-shopping-flow.spec.ts" time="17.475">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-end-to-end-shopping-fl-7200e-y-regression-web-end-to-end-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\web-end-to-end-shopping-fl-7200e-y-regression-web-end-to-end-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/" type="Error">
+<![CDATA[  [chromium] › web\end-to-end-shopping-flow.spec.ts:14:1 › End-to-end customer shopping flow @master @sanity @regression @web @end-to-end 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/
+    Call log:
+      - navigating to "http://localhost/opencart/upload/", waiting until "load"
+
+
+       at ..\fixtures\pageFixtures.ts:38
+
+      36 |     homePage: async ({ page, browserErrors }, use) => {
+      37 |         void browserErrors;
+    > 38 |         await page.goto(appUrl);
+         |                    ^
+      39 |         await use(new HomePage(page));
+      40 |     },
+      41 |     accountPage: async ({ page }, use) => {
+        at Object.homePage (C:\Automation\Playwright_Framework_OpenCart\fixtures\pageFixtures.ts:38:20)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\web-end-to-end-shopping-fl-7200e-y-regression-web-end-to-end-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-end-to-end-shopping-fl-7200e-y-regression-web-end-to-end-chromium\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
